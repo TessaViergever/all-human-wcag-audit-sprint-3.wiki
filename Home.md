@@ -9,22 +9,13 @@
  _... Je hebt headings and landmarks test gedaan op een bestaande website en gedocumenteerd in de wiki<br>_
 
 
-Aanpak
-* Ga naar een bestaande website✔
-* Open de Devtools en klik naar Lighthouse✔
-* Selecteer alleen Accessibility en zorg dat Clear storage aan staat en de Throttling op default.✔
-* Run de test en maak een screenshot van de score en zet deze in de Wiki✔
-* Bekijk het Lighthouse rapport en documenteer de problemen en de goede uitkomsten van de test in de Wiki.
-* Schrijf bij elke onderdeel in je eigen woorden wat het betekent.
-* Schrijf bij de problemen hoe je dit in code zou kunnen oplossen.
-
 ## 1. Skyscanner Lighthouse test
 ![26-10-22-skyscanner-lighthouse-test-2-](https://user-images.githubusercontent.com/112861180/197989307-d7a1fe25-f0fa-41f2-bab1-a75bab381603.png)
 
 
-## Lighthouse rapport: problemen
+### Lighthouse rapport: problemen
 
-### ARIA 
+#### ARIA 
 
 ARIA (Accessible Rich Internet Applications) is bedoeld om interface elementen te kunnen voorzien van context en werking om toegankelijkheid te verbeteren. Met (nette) HTML kom je al een heel eind maar het kan zijn dat HTML elementen niet beschrijvend genoeg zijn, dan kun je ARIA gebruiken.
 - ARIA roles ken je toe om duidelijk te maken om welk type interface element het gaat
@@ -39,7 +30,7 @@ ARIA (Accessible Rich Internet Applications) is bedoeld om interface elementen t
 
 
 
- ### Navigatie 
+ #### Navigatie 
 
 
 Bepaalde HTML elementen komen standaard al als "tabbaar" (link, buttons etc). Andere elementen niet, deze kun je met tabindex="0" focus geven zodat deze genavigeerd kan worden met de Tab toets op het toetsenbord. De default volgorde van Tabben is de volgorde van de DOM (HTML document). Bij gebryik van tabindex="0" op een element blijft de volgorde van de DOM zoals hij is. Een positieve waarde (bijv. tabindex="5") gebruik je om die default volgorde aan te passen. Hoe hoger het getal, hoe hoger dit element komt in de Tab volgorde. Een nadeel hiervan is dat het onvoorspelbaar en verwarrend kan zijn voor mensen die afhankelijk zijn van hun toetsenboard voor navigatie. Je kunt ook een negatieve waarde (bijv. tabindex="-1") gebruiken. Dit zorgt ervoor dat een element tabbaar is, maar niet automatisch toegevoegd wordt aan de tab volgorde. Dit kun je vervolgens met JavaScript activeren. In bepaalde situaties kan dit handig zijn.
@@ -50,12 +41,19 @@ Bepaalde HTML elementen komen standaard al als "tabbaar" (link, buttons etc). An
 
 
 
-## Lighthouse rapport: goede uitkomsten
+### Lighthouse rapport: goede uitkomsten
 
 <img width="600" alt="Uitslag Ligthouse accessibility test van homepage Skyscanner: geslaagde controles (deel 1)" src="https://user-images.githubusercontent.com/112861180/197991122-706cd5ce-2efa-4425-bee3-797c6d519bb0.png">
 
 <img width="600" alt="Uitslag Ligthouse accessibility test van homepage Skyscanner: geslaagde controles (deel 2)" src="https://user-images.githubusercontent.com/112861180/197991709-0a04ff79-f233-4b34-9ed9-50db4ffdb0bd.png">
 
 
+## 2. Handmatige tests
 
-
+Aanpak
+* Lees de handmatige checks die in het Lighthouse rapport worden genoemd
+* Vergelijk de lijst met de checklist van de A11Y Project checklist. Je zult dan zien dat hier (ongeveer) dezelfde checks staan maar dan anders georganiseerd
+* Begin met het testen van de website met je keyboard, zoals beschreven in het artikel "How To Do an Accessibility Review - Start with the keyboard"
+* Test de website met een screenreader, zoals beschreven in het artikel "How To Do an Accessibility Review - Try it with a screen reader"
+* Test de interactive elements en headings and landmarks van de website, zoals beschreven in het artikel "How To Do an Accessibility Review"
+* Documenteer je bevindingen in de Wiki
