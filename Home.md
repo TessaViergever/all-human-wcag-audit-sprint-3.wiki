@@ -18,17 +18,34 @@ Aanpak
 * Schrijf bij elke onderdeel in je eigen woorden wat het betekent.
 * Schrijf bij de problemen hoe je dit in code zou kunnen oplossen.
 
-## Skyscanner Lighthouse test
+## 1. Skyscanner Lighthouse test
 ![26-10-22-skyscanner-lighthouse-test-2-](https://user-images.githubusercontent.com/112861180/197989307-d7a1fe25-f0fa-41f2-bab1-a75bab381603.png)
 
 
 ## Lighthouse rapport: problemen
 
+### ARIA 
+
+ARIA (Accessible Rich Internet Applications) is bedoeld om interface elementen te kunnen voorzien van context en werking om toegankelijkheid te verbeteren. Met (nette) HTML kom je al een heel eind maar het kan zijn dat HTML elementen niet beschrijvend genoeg zijn, dan kun je ARIA gebruiken.
+- ARIA roles ken je toe om duidelijk te maken om welk type interface element het gaat
+- ARIA kenmerk geeft vervolgens aan in welke staat de ARIA role zich bevindt (Als de role verkeerd gekoppeld is, worden de kenmerken automatisch ongeldig.)
+<br>
+-> Je zou dit in de code kunnen oplossen door de juiste koppeling te maken tussen de ARIA roles en kenmerken.
+<br>
+<br>
 <img width="600" alt="Uitslag Ligthouse accessibility test van homepage Skyscanner: problemen Aria (deel 1)" src="https://user-images.githubusercontent.com/112861180/197988944-2a9e8e0e-b2b8-4bbb-a7cc-4682e49494eb.png">
 
 <img width="600" alt="Uitslag Ligthouse accessibility test van homepage Skyscanner: problemen Aria (deel 2)" src="https://user-images.githubusercontent.com/112861180/197988966-89c7e93a-0b62-410d-b53f-d3012d3b1608.png">
-<br>
-<br>
+
+
+
+ ### Navigatie 
+
+
+Bepaalde HTML elementen komen standaard al als "tabbaar" (link, buttons etc). Andere elementen niet, deze kun je met tabindex="0" focus geven zodat deze genavigeerd kan worden met de Tab toets op het toetsenbord. De default volgorde van Tabben is de volgorde van de DOM (HTML document). Bij gebryik van tabindex="0" op een element blijft de volgorde van de DOM zoals hij is. Een positieve waarde (bijv. tabindex="5") gebruik je om die default volgorde aan te passen. Hoe hoger het getal, hoe hoger dit element komt in de Tab volgorde. Een nadeel hiervan is dat het onvoorspelbaar en verwarrend kan zijn voor mensen die afhankelijk zijn van hun toetsenboard voor navigatie. Je kunt ook een negatieve waarde (bijv. tabindex="-1") gebruiken. Dit zorgt ervoor dat een element tabbaar is, maar niet automatisch toegevoegd wordt aan de tab volgorde. Dit kun je vervolgens met JavaScript activeren. In bepaalde situaties kan dit handig zijn.
+
+-> oplossing in de code zou kunnen zijn: geen positieve tabindex gebruiken maar de volgorde in de DOM aanpassen.
+
 <img width="600" alt="Uitslag Ligthouse accessibility test van homepage Skyscanner. Problemen navigatie" src="https://user-images.githubusercontent.com/112861180/197990785-ca362b41-95e4-462a-a402-711a5194454c.png">
 
 
