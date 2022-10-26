@@ -1,9 +1,44 @@
-DEELTAAK Sprint 3 - All Human WCAG Audit
+# DEELTAAK Sprint 3 - All Human WCAG Audit
 
-_Deze opdracht is done als:_
+## _Deze opdracht is done als:_
 
- _... Je hebt een Lighthouse test gedaan op een bestaande website en de test is gedocumenteerd in de Wiki van deze deeltaak<br>_
+ _✔ Je hebt een Lighthouse test gedaan op een bestaande website en de test is gedocumenteerd in de Wiki van deze deeltaak<br>_
  _... Je hebt een keyboard navigatie test gedaan op een bestaande website en gedocumenteerd in de wiki<br>_
  _... Je hebt een screenreader check test gedaan op een bestaande website en gedocumenteerd in de wiki<br>_
  _... Je hebt interactive elements test gedaan op een bestaande website en gedocumenteerd in de wiki<br>_
  _... Je hebt headings and landmarks test gedaan op een bestaande website en gedocumenteerd in de wiki<br>_
+
+
+Aanpak
+* Ga naar een bestaande website✔
+* Open de Devtools en klik naar Lighthouse✔
+* Selecteer alleen Accessibility en zorg dat Clear storage aan staat en de Throttling op default.✔
+* Run de test en maak een screenshot van de score en zet deze in de Wiki✔
+* Bekijk het Lighthouse rapport en documenteer de problemen en de goede uitkomsten van de test in de Wiki.
+* Schrijf bij elke onderdeel in je eigen woorden wat het betekent.
+* Schrijf bij de problemen hoe je dit in code zou kunnen oplossen.
+
+## Skyscanner Lighthouse test
+![26-10-22-skyscanner-lighthouse-test-2-](https://user-images.githubusercontent.com/112861180/197989307-d7a1fe25-f0fa-41f2-bab1-a75bab381603.png)
+
+
+## Lighthouse rapport: problemen
+
+<img width="600" alt="Uitslag Ligthouse accessibility test van homepage Skyscanner: problemen Aria (deel 1)" src="https://user-images.githubusercontent.com/112861180/197988944-2a9e8e0e-b2b8-4bbb-a7cc-4682e49494eb.png">
+
+<img width="600" alt="Uitslag Ligthouse accessibility test van homepage Skyscanner: problemen Aria (deel 2)" src="https://user-images.githubusercontent.com/112861180/197988966-89c7e93a-0b62-410d-b53f-d3012d3b1608.png">
+<br>
+<br>
+<img width="600" alt="Uitslag Ligthouse accessibility test van homepage Skyscanner. Problemen navigatie" src="https://user-images.githubusercontent.com/112861180/197990785-ca362b41-95e4-462a-a402-711a5194454c.png">
+
+
+
+## Lighthouse rapport: goede uitkomsten
+
+<img width="600" alt="Uitslag Ligthouse accessibility test van homepage Skyscanner: geslaagde controles (deel 1)" src="https://user-images.githubusercontent.com/112861180/197991122-706cd5ce-2efa-4425-bee3-797c6d519bb0.png">
+
+<img width="600" alt="Uitslag Ligthouse accessibility test van homepage Skyscanner: geslaagde controles (deel 2)" src="https://user-images.githubusercontent.com/112861180/197991709-0a04ff79-f233-4b34-9ed9-50db4ffdb0bd.png">
+
+
+
+
