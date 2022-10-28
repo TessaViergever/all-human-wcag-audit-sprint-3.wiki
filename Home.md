@@ -80,6 +80,10 @@ In onderstaand screenshot is het niet mogelijk om met de tab/pijltjes toetsen ee
 
 ### Test interactive elements, headings en landmarks
 
+Ik heb de elementen geinspecteerd en gezocht of er gebruik is gemaakt van H1, H2 etc. Dit is wel het geval. Ik begreep alleen niet waarom de H1 van de pagina ergens onderaan leek te staan. Wellicht een strategisce SEO zet?
+![28-10-22-Skyscanner-elements-test-h1](https://user-images.githubusercontent.com/112861180/198582271-d69fc0e4-5910-4096-9511-54804c3f21d8.png)
+
+
 
 
 
