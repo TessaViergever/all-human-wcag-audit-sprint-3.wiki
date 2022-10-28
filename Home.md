@@ -3,8 +3,8 @@
 ## _Deze opdracht is done als:_
 
  _✔ Je hebt een Lighthouse test gedaan op een bestaande website en de test is gedocumenteerd in de Wiki van deze deeltaak<br>_
- _... Je hebt een keyboard navigatie test gedaan op een bestaande website en gedocumenteerd in de wiki<br>_
- _... Je hebt een screenreader check test gedaan op een bestaande website en gedocumenteerd in de wiki<br>_
+ _✔ Je hebt een keyboard navigatie test gedaan op een bestaande website en gedocumenteerd in de wiki<br>_
+ _✔ Je hebt een screenreader check test gedaan op een bestaande website en gedocumenteerd in de wiki<br>_
  _... Je hebt interactive elements test gedaan op een bestaande website en gedocumenteerd in de wiki<br>_
  _... Je hebt headings and landmarks test gedaan op een bestaande website en gedocumenteerd in de wiki<br>_
 
@@ -54,13 +54,33 @@ Aanpak
 * Lees de handmatige checks die in het Lighthouse rapport worden genoemd✔
 * Vergelijk de lijst met de checklist van de A11Y Project checklist. Je zult dan zien dat hier (ongeveer) dezelfde checks staan maar dan anders georganiseerd✔
 * Begin met het testen van de website met je keyboard, zoals beschreven in het artikel "How To Do an Accessibility Review - Start with the keyboard"✔
-* Test de website met een screenreader, zoals beschreven in het artikel "How To Do an Accessibility Review - Try it with a screen reader"
+* Test de website met een screenreader, zoals beschreven in het artikel "How To Do an Accessibility Review - Try it with a screen reader"✔
 * Test de interactive elements en headings and landmarks van de website, zoals beschreven in het artikel "How To Do an Accessibility Review"
 * Documenteer je bevindingen in de Wiki
 
 
 ### Keyboard test
 
-Een aantal van de buttons worden overgeslagen bij tab test. Zie foto
+Een aantal van de buttons worden overgeslagen bij tab test, die heb ik op het screenshot omcirkeld:
+![27-10-22-skyscanner-tab-test](https://user-images.githubusercontent.com/112861180/198561229-c8bbc477-6a6b-4c6a-847d-770594195ebb.png)
+
+Ook wordt de H1 overgeslagen. Ik vind het erg verwarrend.
+
+### Screen reader test
+
+Ik heb NVDA screen reader gebruikt voor deze test. Op de website van Skyscanner kom ik meerdere dingen tegen die niet goed werken of waarvan ik het niet duidelijk/goed vind werken. Hieronder twee voorbeelden.
+
+De screenreader noemt hier telkens een lijst met 3 items (vliegtickets, hotels, autoverhuur) maar ik heb geen idee dat ik bijv. bij Londen zit te kijken, of in Berlijn.
+![28-10-22-Skyscanner-screenreadertest-problemen-1](https://user-images.githubusercontent.com/112861180/198567248-573a6445-9794-4eb0-b182-a0711a97d674.png)
+<br>
+<br>
+In onderstaand screenshot is het niet mogelijk om met de tab/pijltjes toetsen een datum te selecteren. De maand is wel aanpasbaar maar het selecteren van een specifieke datum (wat de bedoeling is van dit veld..) is mij niet gelukt. 
+
+<img width="400" alt="Screenshot Skyscanner. Screen reader test probleem: datum selecteren niet mogelijk" src="https://user-images.githubusercontent.com/112861180/198570272-47ab03d3-b42c-47ee-9b8d-ea2cbc32b018.png">
+
+### Test interactive elements, headings en landmarks
+
+
+
 
 
