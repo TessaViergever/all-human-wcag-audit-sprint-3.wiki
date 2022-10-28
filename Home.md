@@ -6,7 +6,7 @@
  _✔ Je hebt een keyboard navigatie test gedaan op een bestaande website en gedocumenteerd in de wiki<br>_
  _✔ Je hebt een screenreader check test gedaan op een bestaande website en gedocumenteerd in de wiki<br>_
  _... Je hebt interactive elements test gedaan op een bestaande website en gedocumenteerd in de wiki<br>_
- _... Je hebt headings and landmarks test gedaan op een bestaande website en gedocumenteerd in de wiki<br>_
+ _✔ Je hebt headings and landmarks test gedaan op een bestaande website en gedocumenteerd in de wiki<br>_
 
 
 ## 1. Skyscanner Lighthouse test
@@ -82,7 +82,11 @@ In onderstaand screenshot is het niet mogelijk om met de tab/pijltjes toetsen ee
 
 Ik heb de elementen geinspecteerd en gezocht of er gebruik is gemaakt van H1, H2 etc. Dit is wel het geval. Ik begreep alleen niet waarom de H1 van de pagina ergens onderaan leek te staan. Wellicht een strategisce SEO zet?
 ![28-10-22-Skyscanner-elements-test-h1](https://user-images.githubusercontent.com/112861180/198582271-d69fc0e4-5910-4096-9511-54804c3f21d8.png)
+<br>
+<br>
+De interactieve elementen op de website van Skyscanner (buttons/linkjes die op hoover van state veranderen) zijn in hun "unhoovered state" niet altijd herkenbaar als klikbaar. Linkjes krijgen pas een underline als je eroverheen hooverd bijvoorbeeld. Buttons krijgen pas een andere kleur of schaduw als je eroverheen hooverd. Ook is het kleurcontrast daar vrij subtiel en kan ik me voorstellen dat dit voor sommige mensen lastig te onderscheiden kan zijn. Ik kon de color contrast check niet doen omdat het niet mogelijk was om de kleur te checken in gehooverde state. Wel even gekeken naar het kleurcontrast van de niet gehooverde state van de button + de kleur van de tekst in de button. Hieronder het resultaat daarvan.
 
+<img width="400" alt="Screenshot Skyscanner. Uitslag kleur contrast testje" src="https://user-images.githubusercontent.com/112861180/198584403-c728dd33-b45b-4539-bfc9-3022fbfbfbc4.png">
 
 
 
